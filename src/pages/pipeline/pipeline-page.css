@@ -1,0 +1,11 @@
+:host { display: grid; gap: 24px; max-width: 1560px; margin: auto; padding: 18px clamp(16px, 2.6vw, 40px) 40px; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; color: var(--on-ground); }
+h1 { color: #fff; font-size: 22px; letter-spacing: -.01em; }
+nav button { margin-left: auto; background: var(--column); color: #fff; }
+.lost { font-weight: 650; }
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 1101px) { main.open { grid-template-columns: minmax(0, 1fr) auto; } }
+.notice { position: fixed; z-index: 3; inset: auto 16px 20px; display: grid; justify-items: center; pointer-events: none; }
+.notice div { display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 6px 8px 6px 20px; border-radius: 16px; background: #fff; font-weight: 600; box-shadow: 0 12px 34px #1a031090; pointer-events: auto; animation: rise .22s ease-out; }
+.notice .error { padding-right: 20px; background: var(--won); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
